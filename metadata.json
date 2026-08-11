@@ -1,0 +1,10 @@
+{
+  "name": "Remix GUEDES FIDELIDADE",
+  "description": "Programa de fidelidade exclusivo para o Guedes Lava Jato e Estética Automotiva. Acumule selos e ganhe uma geral completa.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
